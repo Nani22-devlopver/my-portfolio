@@ -1,0 +1,159 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080d1c;
+    color: #ffffff;
+    line-height: 1.7;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #10182d;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header h2 {
+    color: #a78bfa;
+    font-size: 28px;
+}
+
+header h2 span {
+    color: #38bdf8;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 22px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #a78bfa;
+}
+
+section {
+    padding: 90px 10%;
+    min-height: 250px;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    background: linear-gradient(120deg, #080d1c, #24134a);
+}
+
+.hero h1 {
+    font-size: clamp(35px, 6vw, 65px);
+    color: #ffffff;
+    margin: 10px 0;
+}
+
+.hero h2 {
+    color: #a78bfa;
+    font-size: 30px;
+}
+
+.hero p {
+    color: #cbd5e1;
+    margin: 8px 0;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 28px;
+    background: linear-gradient(90deg, #7c3aed, #2563eb);
+    color: white;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+}
+
+section h2 {
+    color: #a78bfa;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+section p {
+    color: #cbd5e1;
+    max-width: 800px;
+}
+
+#about, #skills {
+    background: #10182d;
+}
+
+.project {
+    background: #17223b;
+    padding: 25px;
+    margin: 18px 0;
+    border-radius: 12px;
+    border: 1px solid #334155;
+    transition: 0.3s;
+}
+
+.project:hover {
+    transform: translateY(-5px);
+    border-color: #a78bfa;
+}
+
+.project h3 {
+    color: #38bdf8;
+    margin-bottom: 8px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #10182d;
+    color: #94a3b8;
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+        font-size: 13px;
+    }
+
+    section {
+        padding: 65px 7%;
+    }
+
+    .hero {
+        min-height: 70vh;
+    }
+}
