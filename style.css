@@ -756,3 +756,173 @@ a {
         text-align: center;
     }
 }
+
+/* =================================
+   PREMIUM PORTFOLIO ANIMATIONS
+================================= */
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Hero entrance */
+.hero-content {
+    animation: slideInLeft 1s ease both;
+}
+
+.hero-image-wrap {
+    animation: slideInRight 1s ease both;
+}
+
+/* Profile floating */
+.profile-photo {
+    animation: profileFloat 4s ease-in-out infinite;
+}
+
+@keyframes profileFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+/* Floating card */
+.floating-card {
+    animation: cardFloat 3s ease-in-out infinite;
+}
+
+@keyframes cardFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+/* Entrance animations */
+@keyframes slideInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-45px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideInRight {
+    from {
+        opacity: 0;
+        transform: translateX(45px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Button glow */
+.primary-btn {
+    position: relative;
+    overflow: hidden;
+}
+
+.primary-btn::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+        110deg,
+        transparent,
+        rgba(255,255,255,0.35),
+        transparent
+    );
+    transition: 0.6s;
+}
+
+.primary-btn:hover::before {
+    left: 100%;
+}
+
+/* Project card effects */
+.project-card {
+    transform: translateY(0);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-12px) scale(1.02);
+    box-shadow: 0 22px 45px rgba(117, 65, 216, 0.17);
+}
+
+/* Skill card effects */
+.skill-card {
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.skill-card:hover .skill-icon {
+    transform: rotate(10deg) scale(1.1);
+    background: var(--purple);
+    color: white;
+}
+
+.skill-icon {
+    transition: 0.35s ease;
+}
+
+/* Contact animation */
+.contact-item {
+    transition: transform 0.35s ease, border-color 0.35s ease;
+}
+
+.contact-item:hover {
+    transform: translateX(8px);
+    border-color: var(--purple);
+}
+
+/* Hero decoration */
+.hero-decoration {
+    animation: rotateDecoration 12s linear infinite;
+}
+
+@keyframes rotateDecoration {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Section reveal */
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Accessibility: reduce motion */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+
+    .reveal {
+        opacity: 1;
+        transform: none;
+    }
+}
