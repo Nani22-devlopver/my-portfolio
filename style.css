@@ -989,3 +989,45 @@ html {
         height: 250px;
     }
 }
+
+/* PREMIUM SQUARE PROFILE PHOTO */
+
+.hero-image-wrap {
+    border-radius: 28px;
+}
+
+.image-glow {
+    width: 310px;
+    height: 350px;
+    border-radius: 28px;
+}
+
+.profile-photo {
+    width: 290px;
+    height: 330px;
+    object-fit: cover;
+    object-position: center 25%;
+    border-radius: 24px;
+    border: 6px solid #ffffff;
+    outline: 2px solid #9b6be8;
+    box-shadow: 0 15px 45px rgba(100, 55, 170, 0.22);
+}
+
+@media (max-width: 700px) {
+    .hero-image-wrap {
+        width: 280px;
+        height: 320px;
+    }
+
+    .profile-photo {
+        width: 230px;
+        height: 270px;
+        border-radius: 20px;
+    }
+
+    .image-glow {
+        width: 250px;
+        height: 280px;
+        border-radius: 24px;
+    }
+}
