@@ -1,29 +1,28 @@
 
-// Portfolio Website JavaScript
+document.addEventListener("DOMContentLoaded", () => {
 
-document.addEventListener("DOMContentLoaded", function () {
+    // Reveal sections while scrolling
+    const revealElements = document.querySelectorAll(
+        ".section-heading, .about-card, .education-card, .skill-card, .project-card, .resume-card, .contact-item"
+    );
 
-    // Smooth scrolling
-    document.querySelectorAll('nav a, .btn').forEach(function (link) {
-        link.addEventListener("click", function (event) {
-            const target = document.querySelector(this.getAttribute("href"));
-
-            if (target) {
-                event.preventDefault();
-                target.scrollIntoView({
-                    behavior: "smooth"
-                });
-            }
-        });
+    revealElements.forEach(element => {
+        element.classList.add("reveal");
     });
 
-    // Footer year update
-    const footer = document.querySelector("footer p");
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add("active");
+                observer.unobserve(entry.target);
+            }
+        });
+    }, {
+        threshold: 0.12
+    });
 
-    if (footer) {
-        footer.innerHTML =
-            "© " + new Date().getFullYear() +
-            " KOLE NAGENDRA BABU. All Rights Reserved.";
-    }
+    revealElements.forEach(element => {
+        observer.observe(element);
+    });
 
 });
