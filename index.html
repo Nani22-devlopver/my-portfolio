@@ -5,13 +5,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="KOLE NAGENDRA BABU - Full Stack Developer Portfolio">
-    <title>KOLE NAGENDRA BABU | Portfolio</title>
+    <title>KOLE NAGENDRA BABU | Full Stack Developer</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header>
-    <h2>KNB<span>.</span></h2>
+<header class="navbar">
+    <a href="#home" class="logo">KNB<span>.</span></a>
+
     <nav>
         <a href="#home">Home</a>
         <a href="#about">About</a>
@@ -19,115 +25,250 @@
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
         <a href="#resume">Resume</a>
-        <a href="#contact">Contact</a>
+        <a href="#contact" class="nav-contact">Let's Talk ↗</a>
     </nav>
 </header>
 
-<!-- HOME -->
+<main>
+
+<!-- HERO SECTION -->
 <section id="home" class="hero">
-   <img src="profile-photo-cropped.jpg"
-     alt="KOLE NAGENDRA BABU"
-     class="profile-photo">
-    <p>HELLO, WELCOME TO MY PORTFOLIO</p>
-    <h1>KOLE NAGENDRA BABU</h1>
-    <h2>Full Stack Developer</h2>
-    <p>I create modern, responsive and user-friendly web applications.</p>
-    <a class="btn" href="#projects">Explore My Work</a>
+    <div class="hero-content">
+        <span class="eyebrow"><span class="status-dot"></span> WELCOME TO MY PORTFOLIO</span>
+
+        <h1>Hi, I'm <span>KOLE NAGENDRA BABU</span></h1>
+
+        <h2>Full Stack Developer</h2>
+
+        <p>
+            I build modern, responsive and user-friendly web applications.
+            I enjoy turning ideas into meaningful digital experiences
+            using creative design and technology.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#projects" class="btn primary-btn">Explore My Work ↗</a>
+            <a href="#contact" class="btn secondary-btn">Contact Me</a>
+        </div>
+
+        <div class="hero-socials">
+            <a href="https://github.com/Nani22-devlopver" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a href="https://www.linkedin.com/in/darling-nani-a77813446/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        </div>
+    </div>
+
+    <div class="hero-image-wrap">
+        <div class="image-glow"></div>
+        <img src="profile-photo-cropped.jpg"
+             alt="KOLE NAGENDRA BABU"
+             class="profile-photo">
+        <div class="floating-card">
+            <span class="floating-icon">✦</span>
+            <div>
+                <strong>Creative Developer</strong>
+                <small>Building digital experiences</small>
+            </div>
+        </div>
+    </div>
+
+    <div class="hero-decoration">✳</div>
 </section>
 
-<!-- ABOUT -->
-<section id="about">
-    <h2>About Me</h2>
-    <p>
-        Hello! I am KOLE NAGENDRA BABU, an aspiring Full Stack Developer.
-        I am interested in web development, programming and building
-        useful applications. I enjoy learning new technologies and
-        improving my development skills through practical projects.
-    </p>
-</section>
-
-<!-- EDUCATION -->
-<section id="education">
-    <h2>Education</h2>
-    <div class="project">
-        <h3>Bachelor of Arts (B.A.)</h3>
-        <p>Government Degree College, Paderu</p>
-        <p>Year of Completion: 2024</p>
-    </div>
-</section>
-
-<!-- SKILLS -->
-<section id="skills">
-    <h2>Technical Skills</h2>
-    <div class="project">
-        <h3>Frontend Development</h3>
-        <p>HTML, CSS, JavaScript, React.js</p>
-    </div>
-    <div class="project">
-        <h3>Backend Development</h3>
-        <p>Node.js, Express.js, Python</p>
-    </div>
-    <div class="project">
-        <h3>Database</h3>
-        <p>PostgreSQL, MySQL, MongoDB</p>
-    </div>
-    <div class="project">
-        <h3>Tools</h3>
-        <p>Git, GitHub, VS Code</p>
-    </div>
-</section>
-
-<!-- PROJECTS -->
-<section id="projects">
-    <h2>My Projects</h2>
-
-    <div class="project">
-        <h3>Shopping Cart Product Management System</h3>
-        <p>Python-based application for managing products,
-        displaying product details and searching products.</p>
+<!-- ABOUT SECTION -->
+<section id="about" class="section about-section">
+    <div class="section-heading">
+        <span class="section-tag">GET TO KNOW ME</span>
+        <h2>About <span>Me</span></h2>
     </div>
 
-    <div class="project">
-        <h3>Arogya Drishti</h3>
-        <p>A healthcare technology project focused on
-        supporting oral health awareness and patient workflows.</p>
-    </div>
-
-    <div class="project">
-        <h3>AI Mock Interview Assistant</h3>
-        <p>An AI-powered application designed to help users
-        practice interview questions and receive feedback.</p>
+    <div class="about-card">
+        <div class="about-mark">KNB<span>.</span></div>
+        <div class="about-content">
+            <h3>Passionate about building for the web.</h3>
+            <p>
+                Hello! I am KOLE NAGENDRA BABU, an aspiring Full Stack Developer.
+                I am interested in web development, programming and building
+                useful applications. I enjoy learning new technologies and
+                improving my development skills through practical projects.
+            </p>
+            <a href="#contact" class="text-link">Let's connect with me ↗</a>
+        </div>
     </div>
 </section>
 
-<!-- RESUME -->
-<section id="resume">
-    <h2>My Resume</h2>
-    <p>View or download my professional resume.</p>
-<a class="btn" href="resume.pdf.pdf" target="_blank" download>
-    Download My Resume
-</a>
+<!-- EDUCATION SECTION -->
+<section id="education" class="section soft-section">
+    <div class="section-heading">
+        <span class="section-tag">MY BACKGROUND</span>
+        <h2>Education & <span>Learning</span></h2>
+    </div>
+
+    <div class="education-card">
+        <div class="card-icon">🎓</div>
+        <div>
+            <span class="card-label">2024</span>
+            <h3>Bachelor of Arts (B.A.)</h3>
+            <p>Government Degree College, Paderu</p>
+            <span class="education-year">Year of Completion: 2024</span>
+        </div>
+    </div>
 </section>
 
-<!-- CONTACT -->
-<section id="contact">
-    <h2>Contact Me</h2>
-    <p>Email:nagendrababukole@gmail.com</p>
-    <p>GitHub: <a href="https://github.com/Nani22-devlopver" target="_blank">Visit My GitHub</a></p>
-    
-<p>
-    LinkedIn:
-    <a href="https://www.linkedin.com/in/darling-nani-a77813446/"
-       target="_blank" rel="noopener noreferrer">
-       Visit My LinkedIn Profile
-    </a>
-</p>
+<!-- SKILLS SECTION -->
+<section id="skills" class="section">
+    <div class="section-heading">
+        <span class="section-tag">WHAT I WORK WITH</span>
+        <h2>Technical <span>Skills</span></h2>
+        <p>Technologies and tools I use while building projects.</p>
+    </div>
 
-    <p>Portfolio: <a href="https://nani22-devlopver.github.io/my-portfolio/" target="_blank">Visit Website</a></p>
+    <div class="skills-grid">
+        <div class="skill-card">
+            <div class="skill-icon">⌘</div>
+            <h3>Frontend Development</h3>
+            <p>HTML · CSS · JavaScript · React.js</p>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-icon">⚙</div>
+            <h3>Backend Development</h3>
+            <p>Node.js · Express.js · Python</p>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-icon">▤</div>
+            <h3>Database</h3>
+            <p>PostgreSQL · MySQL · MongoDB</p>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-icon">✧</div>
+            <h3>Development Tools</h3>
+            <p>Git · GitHub · VS Code</p>
+        </div>
+    </div>
 </section>
 
-<footer>
-    <p>© 2026 KOLE NAGENDRA BABU. All Rights Reserved.</p>
+<!-- PROJECTS SECTION -->
+<section id="projects" class="section soft-section">
+    <div class="section-heading">
+        <span class="section-tag">WHAT I'VE BUILT</span>
+        <h2>Featured <span>Projects</span></h2>
+        <p>A few projects that reflect my learning and development journey.</p>
+    </div>
+
+    <div class="projects-grid">
+        <article class="project-card">
+            <div class="project-top">
+                <span class="project-number">01</span>
+                <span class="project-symbol">🛒</span>
+            </div>
+            <span class="project-category">PYTHON</span>
+            <h3>Shopping Cart Product Management System</h3>
+            <p>
+                Python-based application for managing products,
+                displaying product details and searching products.
+            </p>
+            <div class="project-tech">
+                <span>Python</span>
+                <span>Product Management</span>
+            </div>
+        </article>
+
+        <article class="project-card featured-project">
+            <div class="project-top">
+                <span class="project-number">02</span>
+                <span class="project-symbol">✚</span>
+            </div>
+            <span class="project-category">HEALTHCARE TECHNOLOGY</span>
+            <h3>Arogya Drishti</h3>
+            <p>
+                A healthcare technology project focused on supporting
+                oral health awareness and patient workflows.
+            </p>
+            <div class="project-tech">
+                <span>Web Application</span>
+                <span>Healthcare</span>
+            </div>
+        </article>
+
+        <article class="project-card">
+            <div class="project-top">
+                <span class="project-number">03</span>
+                <span class="project-symbol">✦</span>
+            </div>
+            <span class="project-category">ARTIFICIAL INTELLIGENCE</span>
+            <h3>AI Mock Interview Assistant</h3>
+            <p>
+                An AI-powered application designed to help users
+                practice interview questions and receive feedback.
+            </p>
+            <div class="project-tech">
+                <span>AI</span>
+                <span>Interview Practice</span>
+            </div>
+        </article>
+    </div>
+</section>
+
+<!-- RESUME SECTION -->
+<section id="resume" class="section resume-section">
+    <div class="resume-card">
+        <div>
+            <span class="section-tag">MY EXPERIENCE & JOURNEY</span>
+            <h2>Want to know more <span>about me?</span></h2>
+            <p>Take a look at my resume for more details about my background.</p>
+        </div>
+        <a class="btn primary-btn" href="resume.pdf.pdf" target="_blank">
+            Download Resume ↓
+        </a>
+    </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section id="contact" class="section contact-section">
+    <div class="section-heading">
+        <span class="section-tag">LET'S CONNECT</span>
+        <h2>Let's Build Something <span>Great</span></h2>
+        <p>Have an opportunity or project in mind? Feel free to reach out.</p>
+    </div>
+
+    <div class="contact-card">
+        <a href="mailto:nagendrababukole@gmail.com" class="contact-item">
+            <span class="contact-icon">✉</span>
+            <div>
+                <small>Email Me</small>
+                <strong>nagendrababukole@gmail.com</strong>
+            </div>
+            <span class="contact-arrow">↗</span>
+        </a>
+
+        <a href="https://github.com/Nani22-devlopver" target="_blank" rel="noopener noreferrer" class="contact-item">
+            <span class="contact-icon">⌘</span>
+            <div>
+                <small>GitHub</small>
+                <strong>View My GitHub</strong>
+            </div>
+            <span class="contact-arrow">↗</span>
+        </a>
+
+        <a href="https://www.linkedin.com/in/darling-nani-a77813446/" target="_blank" rel="noopener noreferrer" class="contact-item">
+            <span class="contact-icon">in</span>
+            <div>
+                <small>LinkedIn</small>
+                <strong>Connect With Me</strong>
+            </div>
+            <span class="contact-arrow">↗</span>
+        </a>
+    </div>
+</section>
+
+</main>
+
+<footer class="footer">
+    <a href="#home" class="logo">KNB<span>.</span></a>
+    <p>Designed & Built by KOLE NAGENDRA BABU</p>
+    <p>© 2026 All Rights Reserved.</p>
 </footer>
 
 <script src="script.js"></script>
