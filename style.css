@@ -926,3 +926,66 @@ html {
         transform: none;
     }
 }
+
+/* PREMIUM PROFILE PHOTO FRAME */
+
+.hero-image-wrap {
+    width: 360px;
+    height: 390px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.image-glow {
+    width: 320px;
+    height: 320px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #d9c2ff, #f3eaff, #b58af5);
+    filter: blur(12px);
+    animation: frameGlow 4s ease-in-out infinite alternate;
+}
+
+.profile-photo {
+    position: relative;
+    width: 290px;
+    height: 290px;
+    object-fit: cover;
+    object-position: center 25%;
+    border-radius: 50%;
+    border: 7px solid #ffffff;
+    outline: 3px solid #9b6be8;
+    box-shadow:
+        0 0 0 10px rgba(155, 107, 232, 0.10),
+        0 15px 45px rgba(100, 55, 170, 0.25);
+    animation: profileFloat 4s ease-in-out infinite;
+}
+
+@keyframes frameGlow {
+    from {
+        transform: scale(0.96);
+        opacity: 0.7;
+    }
+    to {
+        transform: scale(1.06);
+        opacity: 1;
+    }
+}
+
+@media (max-width: 700px) {
+    .hero-image-wrap {
+        width: 280px;
+        height: 320px;
+    }
+
+    .profile-photo {
+        width: 230px;
+        height: 230px;
+    }
+
+    .image-glow {
+        width: 250px;
+        height: 250px;
+    }
+}
