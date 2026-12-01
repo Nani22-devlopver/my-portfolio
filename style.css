@@ -1680,12 +1680,14 @@ body::after {
     animation: collegeGlow 3s ease-in-out infinite alternate;
 }
 
+
 .college-logo img {
     width: 100%;
     height: 100%;
-    object-fit: cover;
+    object-fit: contain;
     border-radius: 14px;
     display: block;
+    background: white;
 }
 
 @keyframes collegeGlow {
