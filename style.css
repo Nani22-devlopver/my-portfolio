@@ -1381,3 +1381,64 @@ html {
         transform: none;
     }
 }
+
+/* ===== EDUCATION ANIMATION ===== */
+.education-card {
+    animation: fadeInUp 1s ease both;
+    transition: all 0.4s ease;
+}
+
+.education-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 25px rgba(155, 89, 255, 0.5);
+    border-color: #a855f7;
+}
+
+/* ===== SKILLS ANIMATION ===== */
+.skill-card {
+    animation: fadeInUp 0.8s ease both;
+    transition: all 0.4s ease;
+}
+
+.skill-card:nth-child(2) { animation-delay: 0.15s; }
+.skill-card:nth-child(3) { animation-delay: 0.30s; }
+.skill-card:nth-child(4) { animation-delay: 0.45s; }
+.skill-card:nth-child(5) { animation-delay: 0.60s; }
+.skill-card:nth-child(6) { animation-delay: 0.75s; }
+
+.skill-card:hover {
+    transform: translateY(-10px) scale(1.04);
+    box-shadow: 0 0 25px rgba(168, 85, 247, 0.5);
+}
+
+/* ===== CONTACT ANIMATION ===== */
+.contact-item {
+    animation: fadeInUp 0.9s ease both;
+    transition: all 0.35s ease;
+}
+
+.contact-item:hover {
+    transform: translateX(10px);
+    box-shadow: 0 0 20px rgba(168, 85, 247, 0.4);
+}
+
+/* ===== COMMON ANIMATION ===== */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .education-card,
+    .skill-card,
+    .contact-item {
+        animation: none;
+        transition: none;
+    }
+}
