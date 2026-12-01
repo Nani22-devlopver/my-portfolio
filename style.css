@@ -1530,3 +1530,138 @@ body::after {
         animation: none;
     }
 }
+
+/* ===== PREMIUM EDUCATION SECTION ===== */
+
+.education-timeline {
+    max-width: 750px;
+    margin: 45px auto;
+    position: relative;
+    padding-left: 25px;
+}
+
+.education-timeline::before {
+    content: "";
+    position: absolute;
+    left: 7px;
+    top: 10px;
+    bottom: 10px;
+    width: 3px;
+    border-radius: 10px;
+    background: linear-gradient(
+        to bottom,
+        #a855f7,
+        #7c3aed,
+        transparent
+    );
+}
+
+.education-card {
+    position: relative;
+    display: flex;
+    gap: 22px;
+    padding: 30px;
+    border: 1px solid rgba(168, 85, 247, 0.4);
+    border-radius: 22px;
+    background: linear-gradient(
+        135deg,
+        rgba(168, 85, 247, 0.15),
+        rgba(255, 255, 255, 0.04)
+    );
+    backdrop-filter: blur(15px);
+    box-shadow: 0 10px 35px rgba(80, 30, 130, 0.15);
+    transition: all 0.4s ease;
+}
+
+.education-card:hover {
+    transform: translateY(-10px);
+    border-color: #c084fc;
+    box-shadow: 0 15px 40px rgba(168, 85, 247, 0.3);
+}
+
+.education-icon {
+    min-width: 65px;
+    height: 65px;
+    display: grid;
+    place-items: center;
+    font-size: 32px;
+    border-radius: 18px;
+    background: linear-gradient(135deg, #a855f7, #6d28d9);
+    box-shadow: 0 0 25px rgba(168, 85, 247, 0.4);
+}
+
+.education-content {
+    flex: 1;
+}
+
+.education-badge {
+    display: inline-block;
+    padding: 6px 13px;
+    margin-bottom: 12px;
+    border-radius: 20px;
+    color: #d8b4fe;
+    background: rgba(168, 85, 247, 0.2);
+    border: 1px solid rgba(192, 132, 252, 0.4);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.education-year {
+    display: block;
+    color: #c084fc;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.education-content h3 {
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.college-name {
+    color: #b9a2d5;
+    line-height: 1.7;
+}
+
+.education-divider {
+    height: 1px;
+    margin: 18px 0;
+    background: linear-gradient(
+        to right,
+        #a855f7,
+        transparent
+    );
+}
+
+.education-description {
+    line-height: 1.8;
+    opacity: 0.85;
+}
+
+.education-completion {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 9px 14px;
+    border-radius: 10px;
+    color: #d8b4fe;
+    background: rgba(168, 85, 247, 0.12);
+    font-size: 13px;
+}
+
+@media (max-width: 600px) {
+    .education-card {
+        padding: 20px;
+        gap: 14px;
+    }
+
+    .education-icon {
+        min-width: 48px;
+        height: 48px;
+        font-size: 24px;
+    }
+
+    .education-content h3 {
+        font-size: 20px;
+    }
+}
