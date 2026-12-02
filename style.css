@@ -1905,3 +1905,19 @@ body::after {
         height: 280px;
     }
 }
+
+
+.certificate-preview {
+    width: 100%;
+    height: 330px;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.certificate-preview img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+    transform: none;
+}
