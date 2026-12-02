@@ -1877,7 +1877,12 @@ body::after {
     }
 }
 
-/* ===== CERTIFICATE PDF PREVIEW ===== */
+
+/* ===== CERTIFICATE PREVIEW ===== */
+
+.certificate-card {
+    min-width: 0;
+}
 
 .certificate-preview {
     width: 100%;
@@ -1893,25 +1898,8 @@ body::after {
     width: 100%;
     height: 100%;
     border: none;
+    display: block;
     background: white;
-}
-
-.certificate-card {
-    min-width: 0;
-}
-
-@media (max-width: 600px) {
-    .certificate-preview {
-        height: 280px;
-    }
-}
-
-
-.certificate-preview {
-    width: 100%;
-    height: 330px;
-    overflow: hidden;
-    border-radius: 12px;
 }
 
 .certificate-preview img {
@@ -1921,16 +1909,9 @@ body::after {
     display: block;
     transform: none;
 }
-.certificate-preview {
-    width: 100%;
-    height: 330px;
-    overflow: hidden;
-    border-radius: 12px;
-}
 
-.certificate-preview iframe {
-    width: 100%;
-    height: 100%;
-    border: none;
-    display: block;
+@media (max-width: 600px) {
+    .certificate-preview {
+        height: 280px;
+    }
 }
