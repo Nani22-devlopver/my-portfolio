@@ -692,14 +692,23 @@ a {
     }
 
     .hero-image-wrap {
-        width: 280px;
-        height: 320px;
-    }
+    width: 280px;
+    height: 320px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
 
-    .profile-photo {
-        width: 230px;
-        height: 270px;
-    }
+.profile-photo {
+    width: 230px;
+    height: 270px;
+    object-fit: cover;
+    display: block;
+    position: relative;
+    z-index: 2;
+    border-radius: 20px;
+}
 
     .image-glow {
         width: 250px;
