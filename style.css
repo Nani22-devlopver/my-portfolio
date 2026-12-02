@@ -1791,3 +1791,88 @@ body::after {
         padding: 23px;
     }
 }
+
+/* ===== PREMIUM NAUKRI PROFILE ===== */
+
+.naukri-card {
+    max-width: 750px;
+    margin: 40px auto;
+    padding: 35px;
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    border-radius: 25px;
+    border: 1px solid rgba(168, 85, 247, 0.4);
+    background: linear-gradient(
+        135deg,
+        rgba(168, 85, 247, 0.17),
+        rgba(255, 255, 255, 0.04)
+    );
+    backdrop-filter: blur(15px);
+    transition: all 0.4s ease;
+}
+
+.naukri-card:hover {
+    transform: translateY(-10px);
+    border-color: #c084fc;
+    box-shadow: 0 15px 40px rgba(168, 85, 247, 0.35);
+}
+
+.naukri-icon {
+    min-width: 80px;
+    height: 80px;
+    display: grid;
+    place-items: center;
+    font-size: 42px;
+    border-radius: 22px;
+    background: linear-gradient(135deg, #a855f7, #6d28d9);
+    box-shadow: 0 0 25px rgba(168, 85, 247, 0.4);
+    transition: transform 0.4s ease;
+}
+
+.naukri-card:hover .naukri-icon {
+    transform: rotate(10deg) scale(1.1);
+}
+
+.naukri-label {
+    color: #c084fc;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.naukri-content h3 {
+    font-size: 24px;
+    margin: 12px 0;
+}
+
+.naukri-content p {
+    line-height: 1.8;
+    opacity: 0.85;
+    margin-bottom: 22px;
+}
+
+.naukri-btn {
+    display: inline-block;
+    padding: 13px 23px;
+    border-radius: 25px;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    background: linear-gradient(135deg, #a855f7, #6d28d9);
+    box-shadow: 0 0 18px rgba(168, 85, 247, 0.35);
+    transition: all 0.3s ease;
+}
+
+.naukri-btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 28px rgba(168, 85, 247, 0.7);
+}
+
+@media (max-width: 600px) {
+    .naukri-card {
+        flex-direction: column;
+        text-align: center;
+        padding: 25px;
+    }
+}
