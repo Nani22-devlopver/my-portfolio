@@ -1895,8 +1895,9 @@ body::after {
 }
 
 .certificate-preview iframe {
-    width: 100%;
+    width: 115%;
     height: 100%;
+    margin-left: -7.5%;
     border: none;
     display: block;
     background: white;
