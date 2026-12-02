@@ -1876,3 +1876,32 @@ body::after {
         padding: 25px;
     }
 }
+
+/* ===== CERTIFICATE PDF PREVIEW ===== */
+
+.certificate-preview {
+    width: 100%;
+    height: 350px;
+    margin: 20px 0;
+    overflow: hidden;
+    border-radius: 14px;
+    background: white;
+    border: 2px solid rgba(168, 85, 247, 0.5);
+}
+
+.certificate-preview iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    background: white;
+}
+
+.certificate-card {
+    min-width: 0;
+}
+
+@media (max-width: 600px) {
+    .certificate-preview {
+        height: 280px;
+    }
+}
